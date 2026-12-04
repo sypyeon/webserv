@@ -3,7 +3,7 @@
 # webserv
 
 An event-driven HTTP/1.1 server built from scratch in C++98.  
-Single-threaded I/O multiplexing via Linux epoll (edge-triggered). 42 Seoul team project.
+Single-threaded I/O multiplexing via Linux epoll (edge-triggered). 42 Gyeongsan team project.
 
 ## Performance
 
